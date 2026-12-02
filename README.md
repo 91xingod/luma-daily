@@ -1,5 +1,9 @@
 # 🔦 LUMA — Daily Optical Prism Puzzle
 
+- **Play Live on Reddit**: https://www.reddit.com/r/luma_daily_dev
+- **Devvit App Listing**: https://developers.reddit.com/apps/luma-daily
+- **1080p Demo Video**: https://github.com/91xingod/luma-daily/releases/tag/v1.0.0
+
 **LUMA** is a bite-sized, tactile daily optical logic game built natively for Reddit using **Devvit Web (React + Hono + Redis)**.
 
 Tap mirrors (`/ \`) and beam splitters (`½`) to refract, split, and blend glowing RGB laser beams until every crystal on the 6×6 optical table is charged with its exact color — in as few moves as possible.
